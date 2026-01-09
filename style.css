@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f0f0f;
+  color: #ffffff;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #1f2937, #111827);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+.buttons a {
+  margin: 0 6px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  text-decoration: none;
+}
+
+.buttons a:hover {
+  background: #1d4ed8;
+}
+
+/* Sections */
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  border-left: 5px solid #2563eb;
+  padding-left: 10px;
+}
+
+/* Projects */
+.projects .project {
+  background: #1c1c1c;
+  padding: 16px;
+  margin-top: 12px;
+  border-radius: 12px;
+}
+
+.project a {
+  display: inline-block;
+  margin-top: 6px;
+  margin-right: 8px;
+  color: #60a5fa;
+}
+
+.stack {
+  opacity: 0.8;
+}
+
+/* Contact */
+.contact a {
+  color: #60a5fa;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+  .hero h1 { font-size: 2.2rem; }
+}
