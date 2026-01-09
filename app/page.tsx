@@ -118,12 +118,10 @@ export default function Portfolio() {
           {/* CTA Buttons */}
           <div className="flex flex-wrap gap-4 pt-6">
             <a
-              href="resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#projects"
               className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:shadow-lg hover:shadow-primary/50 smooth-transition"
             >
-              Download Resume
+              Explore My Work
               <ExternalLink className="w-4 h-4" />
             </a>
             <a
